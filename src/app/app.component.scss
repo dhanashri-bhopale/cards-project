@@ -1,0 +1,12 @@
+.postCard{
+    h2{
+        height: 40px;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+    }
+    img{
+        height: 100px;
+        width: 100px;
+    }
+}

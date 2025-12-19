@@ -1,0 +1,81 @@
+<div class="container mt-4">
+  <div class="row">
+    <div class="col-md-4 mb-4" *ngFor="let c of codingLanguagesArr">
+      <div class="card h-100 mat-elevation-z3">
+        <div class="card-header">
+          <h2 class="mb-0">{{c.title}}</h2>
+        </div>
+        <div class="card-body">
+          <p>{{c.content}}</p>
+        </div>
+        <div class="card-footer d-flex justify-content-between">
+          <button mat-raised-button color="primary">Edit</button>
+          <button mat-raised-button color="warn">Delete</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="row">
+    <div class="col-md-4 mb-4" *ngFor="let p of postsArr">
+      <mat-card class="mat-elevation-z3 h-100 postCard">
+        <mat-card-title>
+          <h2 [title]="p.title">
+            {{p.title}}
+          </h2>
+        </mat-card-title>
+        <mat-card-content>
+          {{p.body}}
+        </mat-card-content>
+        <mat-divider></mat-divider>
+        <mat-card-actions class="d-flex justify-content-between">
+          <button mat-button color="primary">Edit</button>
+          <button mat-button color="warn">Remove</button>
+        </mat-card-actions>
+      </mat-card>
+    </div>
+  </div>
+
+  <div class="row">
+    <div class="col-md-4 mb-4" *ngFor="let f of fruitsArr">
+      <mat-card class="mat-elevation-z3 h-100 postCard">
+        <mat-card-title-group>
+          <mat-card-title>
+            {{f.name}}
+        </mat-card-title>
+        <img [src]="f.imageUrl" alt="">
+        </mat-card-title-group>
+        <mat-card-content>
+          {{f.information}}
+        </mat-card-content>
+        <mat-divider></mat-divider>
+        <mat-card-actions class="d-flex justify-content-between">
+          <button mat-button color="primary">Like</button>
+          <button mat-button color="warn">Share</button>
+        </mat-card-actions>
+      </mat-card>
+    </div>
+  </div>
+
+  <div class="row">
+    <div class="col-md-4 mb-4" *ngFor="let f of productsArr">
+      <mat-card class="mat-elevation-z3 h-100 postCard">
+        <mat-card-title-group>
+          <mat-card-title>
+            {{f.name}}
+        </mat-card-title>
+        <img [src]="f.imageUrl" alt="">
+        </mat-card-title-group>
+        <mat-card-content>
+          {{f.information}}
+        </mat-card-content>
+        <mat-divider></mat-divider>
+        <mat-card-actions class="d-flex justify-content-between">
+          <button mat-button color="primary">Like</button>
+          <button mat-button color="warn">Share</button>
+        </mat-card-actions>
+      </mat-card>
+    </div>
+  </div>
+
+</div>
